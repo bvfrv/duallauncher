@@ -1,4 +1,4 @@
 # DualBox Launcher - ban phat hanh
 
-Moi thu muc `vX.Y` chua `dualbox.apk` cua phien ban do.
-`latest.json` tro toi ban moi nhat; muc Update launcher trong Cai dat Launcher doc file nay de tu cap nhat.
+- Sau khi cài APK, Ae nhớ vào Cài Đặt chọn DualBox làm trình khởi chạy/launcher mặc định nhé
+- Vui lòng báo lỗi qua: 0844 298 628
